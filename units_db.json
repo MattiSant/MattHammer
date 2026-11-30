@@ -3192,5 +3192,76 @@
             "SYLVANETH",
             "REVENANT"
         ]
+    },
+    "Sylvaneth: Spite-Revenants": {
+        "fazione": "Sylvaneth",
+        "n_modelli": 5,
+        "dimensione_basetta": "32mm",
+        "può_essere_rinforzata": true,
+        "campione": true,
+        "punti": 100,
+        "statistiche_cerchio": {
+            "movimento": "6\"",
+            "controllo": 1,
+            "save": "5+",
+            "salute": 2,
+            "ward": "7+"
+        },
+        "difesa": {
+            "salute_per_modello": 2,
+            "save": 5,
+            "ward": 7
+        },
+        "armi": [
+            {
+                "nome": "Cruel Talons and Fangs",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "3",
+                "hit": 3,
+                "wnd": 4,
+                "rend": 0,
+                "dmg": "1",
+                "crit_type": "Crit (Mortal)",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            }
+        ],
+        "abilita": [
+            {
+                "nome": "Shadowcreep",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Movement Phase (Amica)"
+                ],
+                "descrizione": "Spite-Revenants have an affinity with the oppressive dark of the deepwood. They are able to dissolve into the shadows at will, creeping along the spirit paths before emerging once more where the enemy least expect it.\nEffect: If this unit is wholly within the creeping overgrowth, remove this unit from the battlefield and set it up again wholly within 3\" of a terrain feature and more than 9\" from all enemy units. Then, add 1 to charge rolls for this unit for the rest of the turn.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            }
+        ],
+        "keywords": [
+            "INFANTRY",
+            "CHAMPION",
+            "ORDER",
+            "SYLVANETH",
+            "REVENANT"
+        ]
     }
 }
