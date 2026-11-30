@@ -2049,7 +2049,10 @@
             "PRIEST (1)",
             "INFANTRY",
             "FLY",
-            "WARD (6+)"
+            "WARD (6+)",
+            "ORDER",
+            "SYLVANETH",
+            "REVENANT"
         ]
     },
     "Sylvaneth: Treelord Ancient": {
