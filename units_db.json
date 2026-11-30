@@ -3263,5 +3263,118 @@
             "SYLVANETH",
             "REVENANT"
         ]
+    },
+    "Sylvaneth: Kurnoth Hunters with Greatbows": {
+        "fazione": "Sylvaneth",
+        "n_modelli": 3,
+        "dimensione_basetta": "50mm",
+        "può_essere_rinforzata": true,
+        "campione": true,
+        "punti": 190,
+        "statistiche_cerchio": {
+            "movimento": "6\"",
+            "controllo": 2,
+            "save": "4+",
+            "salute": 5,
+            "ward": "7+"
+        },
+        "difesa": {
+            "salute_per_modello": 5,
+            "save": 4,
+            "ward": 7
+        },
+        "armi": [
+            {
+                "nome": "Kurnoth Greatbow",
+                "attiva": true,
+                "ranged": true,
+                "range": "18\"",
+                "atk": "2",
+                "hit": 3,
+                "wnd": 3,
+                "rend": 1,
+                "dmg": "2",
+                "crit_type": "Nessuno",
+                "anti_target": "CAVALRY",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            },
+            {
+                "nome": "Vicious Claws",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "3",
+                "hit": 3,
+                "wnd": 3,
+                "rend": 0,
+                "dmg": "1",
+                "crit_type": "Nessuno",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            }
+        ],
+        "abilita": [
+            {
+                "nome": "Hunter’S Endurance",
+                "tipo": "Passive",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Qualsiasi Fase"
+                ],
+                "descrizione": "As the spirit-song intensifies and the magic of life surges across the battlefield, Kurnoth Hunters are gripped with a sacred fervour of the chase that sees them shrug off wounds.\nEffect: Subtract 1 from the Rend characteristic of weapons used for attacks that target this unit while it is wholly within the creeping overgrowth.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Steady Aim",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Shooting Phase (Amica)"
+                ],
+                "descrizione": "Bow-wielding Kurnoth Hunters are those of their kind who exhibit particular focus and patience. They take the time to carefully aim and line up a target before unleashing their arrows with deadly precision.\nEffect: If this unit has not used a MOVE ability this turn and was not set up this turn, add 1 to hit rolls for this unit’s shooting attacks for the rest of the turn.",
+                "modificatori": {
+                    "mod_hit": 1
+                },
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            }
+        ],
+        "keywords": [
+            "INFANTRY",
+            "CHAMPION",
+            "ORDER",
+            "SYLVANETH",
+            "KURNOTHI"
+        ]
     }
 }
