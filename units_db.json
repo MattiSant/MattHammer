@@ -3587,5 +3587,119 @@
             "SYLVANETH",
             "REVENANT"
         ]
+    },
+    "Sylvaneth: Revenant Seekers": {
+        "fazione": "Sylvaneth",
+        "n_modelli": 3,
+        "dimensione_basetta": "60mm",
+        "può_essere_rinforzata": true,
+        "campione": true,
+        "punti": 180,
+        "statistiche_cerchio": {
+            "movimento": "12\"",
+            "controllo": 2,
+            "save": "4+",
+            "salute": 5,
+            "ward": "7+"
+        },
+        "difesa": {
+            "salute_per_modello": 5,
+            "save": 4,
+            "ward": 7
+        },
+        "armi": [
+            {
+                "nome": "Seeker’s Sickle",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "3",
+                "hit": 3,
+                "wnd": 4,
+                "rend": 1,
+                "dmg": "1",
+                "crit_type": "Crit (Mortal)",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            },
+            {
+                "nome": "Dragonspite’s Mandibles",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "3",
+                "hit": 4,
+                "wnd": 3,
+                "rend": 1,
+                "dmg": "2",
+                "crit_type": "Nessuno",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": true
+            }
+        ],
+        "abilita": [
+            {
+                "nome": "Forest Fighters",
+                "tipo": "Passive",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Qualsiasi Fase"
+                ],
+                "descrizione": "These warriors fight in loosely scattered formations, the better to take advantage of the terrain in their arboreal domains.\nEffect: This unit has a coherency range of 2\".",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Deafening Drone",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Combat Phase (Qualsiasi)"
+                ],
+                "descrizione": "Revenant Seekers circle over the melee, cutting throats and piercing skulls with swipes of their sickles. The buzzing roar of their dragonspites’ wings soon disorientate enemies who engage them in protracted combat.\nDeclare: If this unit did not charge this turn, pick an enemy unit in combat with it to be the target.\nEffect: Subtract 1 from the Attacks characteristic of the target’s melee weapons for the rest of the turn.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": true,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            }
+        ],
+        "keywords": [
+            "CAVALRY",
+            "CHAMPION",
+            "MUSICIAN ( 1/3 )",
+            "STANDARD BEARER ( 1/3 )",
+            "FLY",
+            "ORDER",
+            "SYLVANETH",
+            "REVENANT"
+        ]
     }
 }
