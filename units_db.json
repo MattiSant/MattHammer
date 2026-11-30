@@ -3473,5 +3473,119 @@
             "SYLVANETH",
             "KURNOTHI"
         ]
+    },
+    "Sylvaneth: Spiterider Lancers": {
+        "fazione": "Sylvaneth",
+        "n_modelli": 3,
+        "dimensione_basetta": "60mm",
+        "può_essere_rinforzata": true,
+        "campione": true,
+        "punti": 230,
+        "statistiche_cerchio": {
+            "movimento": "12\"",
+            "controllo": 2,
+            "save": "4+",
+            "salute": 5,
+            "ward": "7+"
+        },
+        "difesa": {
+            "salute_per_modello": 5,
+            "save": 4,
+            "ward": 7
+        },
+        "armi": [
+            {
+                "nome": "Spiterider Lance",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "3",
+                "hit": 3,
+                "wnd": 4,
+                "rend": 1,
+                "dmg": "1",
+                "crit_type": "Crit (2 Hits)",
+                "anti_target": "Nessuno",
+                "charge_dmg": true,
+                "anti_charge": false,
+                "companion": false
+            },
+            {
+                "nome": "Dragonspite’s Mandibles",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "3",
+                "hit": 4,
+                "wnd": 3,
+                "rend": 1,
+                "dmg": "2",
+                "crit_type": "Nessuno",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": true
+            }
+        ],
+        "abilita": [
+            {
+                "nome": "Forest Fighters",
+                "tipo": "Passive",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Qualsiasi Fase"
+                ],
+                "descrizione": "These warriors fight in loosely scattered formations, the better to take advantage of the terrain in their arboreal domains.\nEffect: This unit has a coherency range of 2\".",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Strike And Fade",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Fine Turno (End of Turn)"
+                ],
+                "descrizione": "Spiterider Lancers seek to avoid drawn-out combat, preferring instead to launch blistering attacks from cover and annihilating their target in a furious charge, before disengaging and seeking a fresh direction from which to attack.\nEffect: If this unit charged this turn, remove it from the battlefield and set it up again more than 9\" from all enemy units and wholly within the creeping overgrowth.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": true,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            }
+        ],
+        "keywords": [
+            "CAVALRY",
+            "CHAMPION",
+            "MUSICIAN ( 1/3 )",
+            "STANDARD BEARER ( 1/3 )",
+            "FLY",
+            "ORDER",
+            "SYLVANETH",
+            "REVENANT"
+        ]
     }
 }
