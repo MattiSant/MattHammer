@@ -2966,5 +2966,156 @@
             "SYLVANETH",
             "REVENANT"
         ]
+    },
+    "Sylvaneth: Spirit of Durthu": {
+        "fazione": "Sylvaneth",
+        "n_modelli": 1,
+        "dimensione_basetta": "105x70mm",
+        "può_essere_rinforzata": false,
+        "campione": false,
+        "punti": 320,
+        "statistiche_cerchio": {
+            "movimento": "6\"",
+            "controllo": 5,
+            "save": "3+",
+            "salute": 14,
+            "ward": "7+"
+        },
+        "difesa": {
+            "salute_per_modello": 14,
+            "save": 3,
+            "ward": 7
+        },
+        "armi": [
+            {
+                "nome": "Verdant Blast",
+                "attiva": true,
+                "ranged": true,
+                "range": "12\"",
+                "atk": "5",
+                "hit": 4,
+                "wnd": 3,
+                "rend": 1,
+                "dmg": "2",
+                "crit_type": "Nessuno",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            },
+            {
+                "nome": "Guardian Sword",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "5",
+                "hit": 3,
+                "wnd": 2,
+                "rend": 2,
+                "dmg": "4",
+                "crit_type": "Nessuno",
+                "anti_target": "MONSTER",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            },
+            {
+                "nome": "Massive Impaling Talons",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "2",
+                "hit": 4,
+                "wnd": 2,
+                "rend": 2,
+                "dmg": "3",
+                "crit_type": "Crit (Mortal)",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            }
+        ],
+        "abilita": [
+            {
+                "nome": "Battle Damaged Effect",
+                "tipo": "Passive",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Qualsiasi Fase"
+                ],
+                "descrizione": "While this unit has 10 or more damage points, the Attacks characteristic of its Guardian Sword is 3.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Guardian Of The Glades",
+                "tipo": "Ability",
+                "reazione": true,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Qualsiasi Fase"
+                ],
+                "descrizione": "While they answer to no single glade, the Spirits of Durthu have sworn solemn oaths to safeguard all of Alarielle’s children. In battle, they will stand in defence of the wargrove’s commanders, and their wrath is terrible to behold should those under their protection be imperilled.\nEffect: Add 2 to the charge roll but this unit must end that charge move within ½\" of an enemy unit that is in combat with another friendly SYLVANETH HERO.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Titanic Duel",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Combat Phase (Qualsiasi)"
+                ],
+                "descrizione": "The Spirit of Durthu stamps down hard with one of its trunk-like legs, shaking the earth as well as the enemy’s wits.\nDeclare: Pick an enemy non- FLY INFANTRY or CAVALRY unit in combat with this unit to be the target.\nEffect: Roll a dice. On a 3+, the target has STRIKE-LAST for the rest of the turn.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            }
+        ],
+        "keywords": [
+            "HERO",
+            "MONSTER",
+            "ORDER",
+            "SYLVANETH",
+            "FOREST ELDER"
+        ]
     }
 }
