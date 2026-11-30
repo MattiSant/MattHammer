@@ -2208,5 +2208,157 @@
             "SYLVANETH",
             "FOREST ELDER"
         ]
+    },
+    "Sylvaneth: Treelord": {
+        "fazione": "Sylvaneth",
+        "n_modelli": 1,
+        "dimensione_basetta": "105x70mm",
+        "può_essere_rinforzata": false,
+        "campione": false,
+        "punti": 200,
+        "statistiche_cerchio": {
+            "movimento": "6\"",
+            "controllo": 5,
+            "save": "3+",
+            "salute": 14,
+            "ward": "7+"
+        },
+        "difesa": {
+            "salute_per_modello": 14,
+            "save": 3,
+            "ward": 7
+        },
+        "armi": [
+            {
+                "nome": "Strangleroots",
+                "attiva": true,
+                "ranged": true,
+                "range": "10\"",
+                "atk": "3",
+                "hit": 3,
+                "wnd": 2,
+                "rend": 1,
+                "dmg": "2",
+                "crit_type": "Nessuno",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            },
+            {
+                "nome": "Sweeping Blows",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "5",
+                "hit": 4,
+                "wnd": 2,
+                "rend": 1,
+                "dmg": "2",
+                "crit_type": "Nessuno",
+                "anti_target": "CHARGE",
+                "charge_dmg": false,
+                "anti_charge": true,
+                "companion": false
+            },
+            {
+                "nome": "Massive Impaling Talons",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "2",
+                "hit": 4,
+                "wnd": 2,
+                "rend": 2,
+                "dmg": "3",
+                "crit_type": "Crit (Mortal)",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            }
+        ],
+        "abilita": [
+            {
+                "nome": "Battle Damaged Effect",
+                "tipo": "Passive",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Qualsiasi Fase"
+                ],
+                "descrizione": "While this unit has 10 or more damage points, the Attacks characteristic of its Sweeping Blows is 3.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Lash And Tangle",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Shooting Phase (Qualsiasi)"
+                ],
+                "descrizione": "The whipping tendrils that shoot from the Treelord’s palm ensnare enemies and keep them at bay with their frantic thrashing.\nDeclare: Pick an enemy unit that had any damage points allocated to it this turn by attacks made with this unit’s Strangleroots to be the target.\nEffect: Roll a dice. Add 1 to the roll if the target is within the creeping overgrowth. On a 3+, subtract 1 from hit rolls for the target’s attacks until the start of your next turn.",
+                "modificatori": {
+                    "mod_hit_subito": -1
+                },
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Strangling Grasp",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Combat Phase (Qualsiasi)"
+                ],
+                "descrizione": "The Treelord’s tendrils coil around a chosen foe, crushing the life out of them.\nDeclare: Pick a visible enemy unit within 10\" of this unit to be the target.\nEffect: Roll a dice. If the roll exceeds the target’s Health characteristic, 1 model in the target unit is slain.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            }
+        ],
+        "keywords": [
+            "MONSTER",
+            "ORDER",
+            "SYLVANETH",
+            "FOREST ELDER"
+        ]
     }
 }
