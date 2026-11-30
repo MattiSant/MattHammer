@@ -2731,5 +2731,144 @@
             "SYLVANETH",
             "FOREST ELDER"
         ]
+    },
+    "Sylvaneth: Drycha Hamadreth": {
+        "fazione": "Sylvaneth",
+        "n_modelli": 1,
+        "dimensione_basetta": "105x70mm",
+        "può_essere_rinforzata": false,
+        "campione": false,
+        "punti": 250,
+        "statistiche_cerchio": {
+            "movimento": "10\"",
+            "controllo": 5,
+            "save": "3+",
+            "salute": 12,
+            "ward": "7+"
+        },
+        "difesa": {
+            "salute_per_modello": 12,
+            "save": 3,
+            "ward": 7
+        },
+        "armi": [
+            {
+                "nome": "Slashing Talons",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "5",
+                "hit": 3,
+                "wnd": 2,
+                "rend": 2,
+                "dmg": "2",
+                "crit_type": "Crit (2 Hits)",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            },
+            {
+                "nome": "Swarm of Spites",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "20",
+                "hit": 4,
+                "wnd": 4,
+                "rend": 0,
+                "dmg": "1",
+                "crit_type": "Crit (Mortal)",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": true
+            }
+        ],
+        "abilita": [
+            {
+                "nome": "Terror Of The Deep Woods",
+                "tipo": "Passive",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Qualsiasi Fase"
+                ],
+                "descrizione": "When faced with Drycha’s fury, even the most seasoned warriors feel like young rabbits frozen beneath the gaze of a hungry wolf.\nEffect: Enemy units cannot use RUN or RETREAT abilities while they are within 9\" of this unit.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Enrange the Spites",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Hero Phase (Amica)"
+                ],
+                "descrizione": "ENRAGE THE SPITES : Drycha shares a special kinship with the flitting, scuttling lesser spirits of the forest, who are stirred into a frenzy when her ire is raised.\nDeclare: Pick up to 3 enemy units that are visible to and within 12\" of this unit or that are within the creeping overgrowth to be the targets, then make a casting roll of 2D6.\nEffect: Inflict D3 mortal damage on each target.",
+                "modificatori": {
+                    "mortal_extra_fisso": 2.0
+                },
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "D3",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 2.0
+                }
+            },
+            {
+                "nome": "1",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Charge Phase (Amica)"
+                ],
+                "descrizione": "MERCILESS AMBUSH : Despite her size and terrifying presence, Drycha stalks silently through hidden realm-root passageways, emerging without warning to fall upon her prey.\nDeclare: If this unit is not in combat and has not used a RUN or RETREAT ability this turn, make a charge roll of 2D6.\nEffect: You can remove this unit from the battlefield and set it up again within ½\" of an enemy unit and wholly within X\" of a terrain feature that has a friendly overgrown token, where X is equal to the charge roll. If you do so, this unit has charged.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            }
+        ],
+        "keywords": [
+            "UNIQUE",
+            "HERO",
+            "MONSTER",
+            "WIZARD ( 1 )",
+            "ORDER",
+            "SYLVANETH",
+            "FOREST ELDER"
+        ]
     }
 }
