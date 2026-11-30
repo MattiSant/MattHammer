@@ -2360,5 +2360,238 @@
             "SYLVANETH",
             "FOREST ELDER"
         ]
+    },
+    "Sylvaneth: Alarielle the Everqueen": {
+        "fazione": "Sylvaneth",
+        "n_modelli": 1,
+        "dimensione_basetta": "160mm",
+        "può_essere_rinforzata": false,
+        "campione": false,
+        "punti": 620,
+        "statistiche_cerchio": {
+            "movimento": "14\"",
+            "controllo": 10,
+            "save": "4+",
+            "salute": 16,
+            "ward": "5+"
+        },
+        "difesa": {
+            "salute_per_modello": 16,
+            "save": 4,
+            "ward": 5
+        },
+        "armi": [
+            {
+                "nome": "Spear of Kurnoth",
+                "attiva": true,
+                "ranged": true,
+                "range": "12\"",
+                "atk": "1",
+                "hit": 2,
+                "wnd": 3,
+                "rend": 2,
+                "dmg": "4",
+                "crit_type": "Nessuno",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            },
+            {
+                "nome": "Spear of Kurnoth",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "5",
+                "hit": 3,
+                "wnd": 3,
+                "rend": 2,
+                "dmg": "2",
+                "crit_type": "Nessuno",
+                "anti_target": "Nessuno",
+                "charge_dmg": true,
+                "anti_charge": false,
+                "companion": false
+            },
+            {
+                "nome": "Wardroth Beetle’s Antlers",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "6",
+                "hit": 4,
+                "wnd": 2,
+                "rend": 2,
+                "dmg": "4",
+                "crit_type": "Nessuno",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": true
+            }
+        ],
+        "abilita": [
+            {
+                "nome": "Battle Damaged Effect",
+                "tipo": "Passive",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Qualsiasi Fase"
+                ],
+                "descrizione": "While this unit has 10 or more damage points, the Attacks characteristic of its Wardroth Beetle’s Antlers is 4.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Seasons Of War",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Inizio del Turno (Start of Turn)"
+                ],
+                "descrizione": "Alarielle and her children are fundamentally intertwined with the shifting of the seasons, and their abilities and temperaments alter accordingly. It is within the power of the goddess to temporarily manipulate this state of being, should she wish it.\nDeclare: You must use this ability.\nEffect: Pick 1 of the following effects to apply for the rest of the battle round. You cannot pick the effect that you picked in the previous battle round.\nThe Burgeoning: Each time a friendly Awakened Wyldwood uses the ‘Ever Growing’ ability, you can pick any terrain feature your opponent does not control to be the target rather than the closest.\nThe Reaping: Add 1 to casting rolls and chanting rolls for friendly SYLVANETH units while they are wholly within 12\" of this unit.\nThe Dwindling: Friendly SYLVANETH units can use CHARGE abilities even if they used a RETREAT ability in the same turn. In addition, no mortal damage is inflicted on those units when they use RETREAT abilities.\nEverdusk: Each time you use the ‘ Creeping Dread’ ability this battle round, you can pick up to 3 targets instead of 1.",
+                "modificatori": {
+                    "mortal_extra_fisso": 2.0
+                },
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "D3",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 2.0
+                }
+            },
+            {
+                "nome": "Lifebloom",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Hero Phase (Qualsiasi)"
+                ],
+                "descrizione": "Just as the Burgeoning follows Everdusk, the restorative energies of Ghyran heal Alarielle’s wounds with cyclical inevitability.\nEffect: Heal (2D6) this unit.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Metamorphosis",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Hero Phase (Amica)"
+                ],
+                "descrizione": "METAMORPHOSIS : With a fierce glare, Alarielle’s foes are wracked with creaking contortions as they violently transform into twisted effigies of living wood.\nDeclare: Pick a visible enemy unit within 12\" of this unit to be the target, then make a casting roll of 2D6.\nEffect: Inflict 2D3 mortal damage on the target. If the target would be destroyed by this spell, before removing any models, pick the closest terrain feature to the target that does not have a friendly overgrown token and give it a friendly overgrown token. If all terrain features on the battlefield already have a friendly overgrown token, inflict D3 mortal damage on each enemy unit within 6\" of the target instead.",
+                "modificatori": {
+                    "mortal_extra_fisso": 4.0
+                },
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "2D3",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 4.0
+                }
+            },
+            {
+                "nome": "The Goddes of Life",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": true,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Movement Phase (Amica)"
+                ],
+                "descrizione": "THE GODDESS OF LIFE : So long as Ghyran endures, so will the Everqueen.\nDeclare: This unit can use this ability even if it has been destroyed.\nEffect: Set up a replacement unit with 8 damage points allocated to it ( ward rolls cannot be made for those damage points) wholly within the creeping overgrowth and more than 9\" from all enemy units.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Living Battering Ram",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Charge Phase (Qualsiasi)"
+                ],
+                "descrizione": "A charging Wardroth Beetle tramples all in its path.\nDeclare: If this unit charged this turn, pick a visible enemy unit within 1\" of it to be the target.\nEffect: Roll a dice. On a 3+, inflict an amount of mortal damage on the target equal to the roll.",
+                "modificatori": {
+                    "mortal_extra_fisso": 1.33
+                },
+                "condizioni": {
+                    "richiede_carica": true,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 0.6666666666666666,
+                    "mortal_dmg_expr": "D3",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 1.33
+                }
+            }
+        ],
+        "keywords": [
+            "WARMASTER",
+            "UNIQUE",
+            "HERO",
+            "MONSTER",
+            "WIZARD ( 3 )",
+            "FLY",
+            "WARD ( 5+ )",
+            "ORDER",
+            "SYLVANETH"
+        ]
     }
 }
