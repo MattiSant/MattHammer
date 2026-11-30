@@ -2051,5 +2051,159 @@
             "FLY",
             "WARD (6+)"
         ]
+    },
+    "Sylvaneth: Treelord Ancient": {
+        "fazione": "Sylvaneth",
+        "n_modelli": 1,
+        "dimensione_basetta": "105x70mm",
+        "può_essere_rinforzata": false,
+        "campione": false,
+        "punti": 260,
+        "statistiche_cerchio": {
+            "movimento": "6\"",
+            "controllo": 5,
+            "save": "3+",
+            "salute": 14,
+            "ward": "7+"
+        },
+        "difesa": {
+            "salute_per_modello": 14,
+            "save": 3,
+            "ward": 7
+        },
+        "armi": [
+            {
+                "nome": "Doom Tendril Staff",
+                "attiva": true,
+                "ranged": true,
+                "range": "18\"",
+                "atk": "4",
+                "hit": 4,
+                "wnd": 2,
+                "rend": 1,
+                "dmg": "D3",
+                "crit_type": "Nessuno",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            },
+            {
+                "nome": "Sweeping Blows",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "5",
+                "hit": 4,
+                "wnd": 2,
+                "rend": 1,
+                "dmg": "2",
+                "crit_type": "Nessuno",
+                "anti_target": "CHARGE",
+                "charge_dmg": false,
+                "anti_charge": true,
+                "companion": false
+            },
+            {
+                "nome": "Massive Impaling Talons",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "2",
+                "hit": 4,
+                "wnd": 2,
+                "rend": 2,
+                "dmg": "3",
+                "crit_type": "Crit (Mortal)",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            }
+        ],
+        "abilita": [
+            {
+                "nome": "Battle Damaged Effect",
+                "tipo": "Passive",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Qualsiasi Fase"
+                ],
+                "descrizione": "While this unit has 10 or more damage points, the Attacks characteristic of its Sweeping Blows is 3.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Awakening Slumbering Spirits",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Movement Phase (Amica)"
+                ],
+                "descrizione": "As the Sylvaneth reclaim parts of the realms, the spirit-song calls out to tree spirits that are deep in slumber to rejoin the glades.\nDeclare: Pick a visible terrain feature that has a friendly overgrown token and is within 12\" of this unit. Then, pick a friendly non- UNIQUE KURNOTHI or Treelord unit that has been destroyed to be the target.\nEffect: Set up a replacement unit with 1 model from the target unit wholly within 6\" of that terrain feature and more than 9\" from all enemy units. Then, remove the friendly overgrown token from that terrain feature. If the target was a Treelord, allocate 10 damage points to the replacement unit ( ward rolls cannot be made for those damage points).",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Eldest Of Elders",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Combat Phase (Qualsiasi)"
+                ],
+                "descrizione": "The Treelord Ancient imparts its ancient wisdom through the spirit-song to the members of its circle, enlightening them on how best to deal with these particular enemies of the forest.\nDeclare: Pick each friendly FOREST ELDER within this unit’s combat range to be the targets.\nEffect: Roll a dice for each target. On a 3+, add 1 to hit rolls for that target’s combat attacks until the start of your next turn.",
+                "modificatori": {
+                    "mod_hit": 1
+                },
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            }
+        ],
+        "keywords": [
+            "HERO",
+            "MONSTER",
+            "WIZARD ( 2 )",
+            "ORDER",
+            "SYLVANETH",
+            "FOREST ELDER"
+        ]
     }
 }
