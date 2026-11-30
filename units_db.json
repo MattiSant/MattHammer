@@ -1954,5 +1954,102 @@
             "SYLVANETH",
             "KURNOTHI"
         ]
+    },
+    "Sylvaneth: Warsong Revenant": {
+        "fazione": "Sylvaneth",
+        "n_modelli": 1,
+        "dimensione_basetta": "105x70mm",
+        "può_essere_rinforzata": false,
+        "campione": false,
+        "punti": 190,
+        "statistiche_cerchio": {
+            "movimento": "6\"",
+            "controllo": 2,
+            "save": "5+",
+            "salute": 7,
+            "ward": "6+"
+        },
+        "difesa": {
+            "salute_per_modello": 7,
+            "save": 5,
+            "ward": 6
+        },
+        "armi": [
+            {
+                "nome": "Spirit Falchion and Spearing Vines",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "5",
+                "hit": 3,
+                "wnd": 3,
+                "rend": 1,
+                "dmg": "D3",
+                "crit_type": "Nessuno",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            }
+        ],
+        "abilita": [
+            {
+                "nome": "Alarielle’S Song",
+                "tipo": "Passive",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Qualsiasi Fase"
+                ],
+                "descrizione": "To the Sylvaneth, the sound that emanates from a Warsong Revenant’s flute is sweet and uplifting. To their foes, it is a sonic assault of devastating potency.\nEffect: Friendly SYLVANETH units have WARD (6+) while they are wholly within 12\" of this unit. Subtract 1 from ward rolls for enemy units while they are within 12\" of this unit.",
+                "modificatori": {
+                    "ward_nativo": 6
+                },
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Rousing Accompaniment",
+                "tipo": "Ability",
+                "reazione": true,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Qualsiasi Fase"
+                ],
+                "descrizione": "The harmonies played by the Warsong Revenants entwine with and enhance the spirit-song.\nEffect: Re-roll that chanting roll.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            }
+        ],
+        "keywords": [
+            "HERO",
+            "PRIEST (1)",
+            "INFANTRY",
+            "FLY",
+            "WARD (6+)"
+        ]
     }
 }
