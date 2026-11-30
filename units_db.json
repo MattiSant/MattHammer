@@ -3813,5 +3813,134 @@
             "SYLVANETH",
             "REVENANT"
         ]
+    },
+    "Sylvaneth: The Twistweald": {
+        "fazione": "Sylvaneth",
+        "n_modelli": 8,
+        "dimensione_basetta": "Variabile",
+        "può_essere_rinforzata": true,
+        "campione": true,
+        "punti": 160,
+        "statistiche_cerchio": {
+            "movimento": "6\"",
+            "controllo": 1,
+            "save": "5+",
+            "salute": 2,
+            "ward": "7+"
+        },
+        "difesa": {
+            "salute_per_modello": 2,
+            "save": 5,
+            "ward": 7
+        },
+        "armi": [
+            {
+                "nome": "Voracious Swarm",
+                "attiva": true,
+                "ranged": true,
+                "range": "10\"",
+                "atk": "6",
+                "hit": 3,
+                "wnd": 4,
+                "rend": 1,
+                "dmg": "1",
+                "crit_type": "Nessuno",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            },
+            {
+                "nome": "Warden’s Bow",
+                "attiva": true,
+                "ranged": true,
+                "range": "18\"",
+                "atk": "2",
+                "hit": 3,
+                "wnd": 4,
+                "rend": 1,
+                "dmg": "1",
+                "crit_type": "Nessuno",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            },
+            {
+                "nome": "Twistroot Weapons",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "3",
+                "hit": 3,
+                "wnd": 4,
+                "rend": 1,
+                "dmg": "1",
+                "crit_type": "Nessuno",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            }
+        ],
+        "abilita": [
+            {
+                "nome": "Latching Paraspites",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Fine Turno (End of Turn)"
+                ],
+                "descrizione": "The Twistweald are riddled with horrific parasitic plants and fungi that latch onto others nearby, draining them of their vitality.\nDeclare: Pick an enemy unit in combat with this unit to be the target.\nEffect: The target has the INFESTED keyword for the rest of the battle. INFESTED enemy units cannot move more than 6\" when using non- CHARGE MOVE abilities.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Pain-Induced Frenzy",
+                "tipo": "Passive",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Qualsiasi Fase"
+                ],
+                "descrizione": "The pain caused by the Twistweald’s parasitic infestations reaches its zenith when their thoughts turn to imminent murder-making, driving them into an agonised fury.\nEffect: This unit’s melee weapons have Crit (2 Hits) if it charged in the same turn.",
+                "modificatori": {
+                    "crit_override": "Crit (2 Hits)"
+                },
+                "condizioni": {
+                    "richiede_carica": true,
+                    "richiede_5_modelli": false,
+                    "solo_melee": true,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            }
+        ],
+        "keywords": [
+            "INFANTRY",
+            "CHAMPION ( 1/8 )",
+            "ORDER",
+            "SYLVANETH",
+            "REVENANT"
+        ]
     }
 }
