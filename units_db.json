@@ -3701,5 +3701,117 @@
             "SYLVANETH",
             "REVENANT"
         ]
+    },
+    "Sylvaneth: Gossamid Archers": {
+        "fazione": "Sylvaneth",
+        "n_modelli": 5,
+        "dimensione_basetta": "32mm",
+        "può_essere_rinforzata": true,
+        "campione": true,
+        "punti": 120,
+        "statistiche_cerchio": {
+            "movimento": "12\"",
+            "controllo": 1,
+            "save": "5+",
+            "salute": 2,
+            "ward": "7+"
+        },
+        "difesa": {
+            "salute_per_modello": 2,
+            "save": 5,
+            "ward": 7
+        },
+        "armi": [
+            {
+                "nome": "Gossamid Bow",
+                "attiva": true,
+                "ranged": true,
+                "range": "12\"",
+                "atk": "2",
+                "hit": 3,
+                "wnd": 4,
+                "rend": 1,
+                "dmg": "1",
+                "crit_type": "Crit (Auto-wound)",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            },
+            {
+                "nome": "Cruel Talons",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "1",
+                "hit": 3,
+                "wnd": 4,
+                "rend": 0,
+                "dmg": "1",
+                "crit_type": "Nessuno",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            }
+        ],
+        "abilita": [
+            {
+                "nome": "Forest Fighters",
+                "tipo": "Passive",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Qualsiasi Fase"
+                ],
+                "descrizione": "These warriors fight in loosely scattered formations, the better to take advantage of the terrain in their arboreal domains.\nEffect: This unit has a coherency range of 2\".",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Zephyrspites",
+                "tipo": "Ability",
+                "reazione": true,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Qualsiasi Fase"
+                ],
+                "descrizione": "These symbiotic winged spites offer their hosts unparalleled manoeuvrability, allowing them to swiftly reposition after loosing a deadly volley.\nEffect: After that SHOOT ability has been resolved, this unit can move up to D6\". It cannot move into combat during any part of that move.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            }
+        ],
+        "keywords": [
+            "INFANTRY",
+            "CHAMPION",
+            "FLY",
+            "ORDER",
+            "SYLVANETH",
+            "REVENANT"
+        ]
     }
 }
