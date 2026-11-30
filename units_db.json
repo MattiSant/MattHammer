@@ -2870,5 +2870,101 @@
             "SYLVANETH",
             "FOREST ELDER"
         ]
+    },
+    "Sylvaneth: Arch-Revenant": {
+        "fazione": "Sylvaneth",
+        "n_modelli": 1,
+        "dimensione_basetta": "40mm",
+        "può_essere_rinforzata": false,
+        "campione": false,
+        "punti": 90,
+        "statistiche_cerchio": {
+            "movimento": "12\"",
+            "controllo": 2,
+            "save": "4+",
+            "salute": 6,
+            "ward": "7+"
+        },
+        "difesa": {
+            "salute_per_modello": 6,
+            "save": 4,
+            "ward": 7
+        },
+        "armi": [
+            {
+                "nome": "Arch-Revenant’s Glaive",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "5",
+                "hit": 3,
+                "wnd": 4,
+                "rend": 1,
+                "dmg": "2",
+                "crit_type": "Nessuno",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            }
+        ],
+        "abilita": [
+            {
+                "nome": "Gossamid Commander",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Combat Phase (Qualsiasi)"
+                ],
+                "descrizione": "The winged Arch-Revenants often go to battle at the head of a flight of Gossamid Archers, who loose coordinated volleys of arrows as their leader plunges into the fight.\nDeclare: If this unit charged this turn, pick a visible friendly Gossamid Archers unit that is not in combat and is wholly within 18\" of this unit to be the target.\nEffect: The target can immediately use a SHOOT ability as if it were your shooting phase but all of the attacks made as part of that SHOOT ability must target an enemy unit that is in combat with this unit.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": true,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Fight And Fly",
+                "tipo": "Ability",
+                "reazione": true,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Qualsiasi Fase"
+                ],
+                "descrizione": "Arch-Revenants have perfected the art of mobile warfare, diving down to slay their targets before swiftly retreating to the skies before the foe can muster a reprisal.\nEffect: If this unit charged this turn, this unit can move up to 2D6\" after that FIGHT ability has been resolved. It cannot end that move in combat.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": true,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            }
+        ],
+        "keywords": [
+            "HERO",
+            "INFANTRY",
+            "FLY",
+            "ORDER",
+            "SYLVANETH",
+            "REVENANT"
+        ]
     }
 }
