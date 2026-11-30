@@ -3376,5 +3376,102 @@
             "SYLVANETH",
             "KURNOTHI"
         ]
+    },
+    "Sylvaneth: Kurnoth Hunters with Greatscythes": {
+        "fazione": "Sylvaneth",
+        "n_modelli": 3,
+        "dimensione_basetta": "50mm",
+        "può_essere_rinforzata": true,
+        "campione": true,
+        "punti": 200,
+        "statistiche_cerchio": {
+            "movimento": "6\"",
+            "controllo": 2,
+            "save": "4+",
+            "salute": 5,
+            "ward": "7+"
+        },
+        "difesa": {
+            "salute_per_modello": 5,
+            "save": 4,
+            "ward": 7
+        },
+        "armi": [
+            {
+                "nome": "Kurnoth Greatscythe",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "3",
+                "hit": 3,
+                "wnd": 3,
+                "rend": 1,
+                "dmg": "3",
+                "crit_type": "Nessuno",
+                "anti_target": "CHARGE",
+                "charge_dmg": false,
+                "anti_charge": true,
+                "companion": false
+            }
+        ],
+        "abilita": [
+            {
+                "nome": "Hunter’S Endurance",
+                "tipo": "Passive",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Qualsiasi Fase"
+                ],
+                "descrizione": "As the spirit-song intensifies and the magic of life surges across the battlefield, Kurnoth Hunters are gripped with a sacred fervour of the chase that sees them shrug off wounds.\nEffect: Subtract 1 from the Rend characteristic of weapons used for attacks that target this unit while it is wholly within the creeping overgrowth.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Tanglethorn Thickets",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Combat Phase (Qualsiasi)"
+                ],
+                "descrizione": "Scythe-wielding Kurnoth Hunters have developed the technique of summoning carpets of thorned vines that snare and shred foes who approach without caution.\nDeclare: Pick an enemy unit that charged this turn and is in combat with this unit to be the target.\nEffect: Roll a dice for each model in this unit that is in combat with the target. For each 3+, inflict 1 mortal damage on the target.",
+                "modificatori": {
+                    "mortal_extra_fisso": 0.67
+                },
+                "condizioni": {
+                    "richiede_carica": true,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 0.6666666666666666,
+                    "mortal_dmg_expr": "1",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.67
+                }
+            }
+        ],
+        "keywords": [
+            "INFANTRY",
+            "CHAMPION",
+            "ORDER",
+            "SYLVANETH",
+            "KURNOTHI"
+        ]
     }
 }
