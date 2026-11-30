@@ -2593,5 +2593,143 @@
             "ORDER",
             "SYLVANETH"
         ]
+    },
+    "Sylvaneth: The Lady of Vines": {
+        "fazione": "Sylvaneth",
+        "n_modelli": 1,
+        "dimensione_basetta": "80mm",
+        "può_essere_rinforzata": false,
+        "campione": false,
+        "punti": 280,
+        "statistiche_cerchio": {
+            "movimento": "6\"",
+            "controllo": 5,
+            "save": "4+",
+            "salute": 10,
+            "ward": "5+"
+        },
+        "difesa": {
+            "salute_per_modello": 10,
+            "save": 4,
+            "ward": 5
+        },
+        "armi": [
+            {
+                "nome": "Kurnotheal’s Wrath",
+                "attiva": true,
+                "ranged": true,
+                "range": "12\"",
+                "atk": "1",
+                "hit": 2,
+                "wnd": 2,
+                "rend": 2,
+                "dmg": "D6",
+                "crit_type": "Nessuno",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            },
+            {
+                "nome": "Kurnotheal’s Wrath and Lashing Vines",
+                "attiva": true,
+                "ranged": false,
+                "range": "Melee",
+                "atk": "6",
+                "hit": 3,
+                "wnd": 3,
+                "rend": 2,
+                "dmg": "2",
+                "crit_type": "Crit (Mortal)",
+                "anti_target": "Nessuno",
+                "charge_dmg": false,
+                "anti_charge": false,
+                "companion": false
+            }
+        ],
+        "abilita": [
+            {
+                "nome": "Hand Of The Everqueen",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Hero Phase (Qualsiasi)"
+                ],
+                "descrizione": "Thrusting her tendrils into the ground, the Lady of Vines wields the power she inherited from Alarielle to channel her magic through root and mycelium to reach a distant target.\nDeclare: Pick a terrain feature within 18\" of this unit that has a friendly overgrown token to be the target.\nEffect: The next time this unit uses a non- SUMMON SPELL ability this phase, when picking targets for that spell, you can measure range and visibility from the target terrain feature instead of from this unit, and your opponent can measure range and visibility to the target terrain feature instead of to this unit for the purposes of the ‘ Unbind’ ability.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Protection of the Everqueen",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": false,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Hero Phase (Amica)"
+                ],
+                "descrizione": "PROTECTION OF THE EVERQUEEN : The Lady of Vines shields her fellow Sylvaneth with the purifying power of her goddess mother.\nDeclare: Make a casting roll of 2D6. Add 1 to the roll if this unit is wholly within the creeping overgrowth.\nEffect: Until the start of your next turn, friendly SYLVANETH units have WARD ( 5+ ) while they are wholly within 12\" of this unit.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            },
+            {
+                "nome": "Verdian Crown",
+                "tipo": "Ability",
+                "reazione": false,
+                "once_per_battle": true,
+                "valore_lancio": 0,
+                "fasi": [
+                    "Hero Phase (Qualsiasi)"
+                ],
+                "descrizione": "The invigorating power of the Everqueen herself radiates from the ornate jade crown borne by the Lady of Vines.\nDeclare: Pick a terrain feature within 18\" of this unit that does not have a friendly overgrown token to be the target.\nEffect: Give the target a friendly overgrown token.",
+                "modificatori": {},
+                "condizioni": {
+                    "richiede_carica": false,
+                    "richiede_5_modelli": false,
+                    "solo_melee": false,
+                    "solo_ranged": false,
+                    "mortal_prob": 1.0,
+                    "mortal_dmg_expr": "0",
+                    "mortal_extra_dadi": 0,
+                    "mortal_extra_tipo": 6,
+                    "mortal_extra_soglia": "Nessuna (Somma)",
+                    "mortal_extra_fisso": 0.0
+                }
+            }
+        ],
+        "keywords": [
+            "UNIQUE",
+            "HERO",
+            "MONSTER",
+            "WIZARD ( 2 )",
+            "WARD ( 5+ )",
+            "ORDER",
+            "SYLVANETH",
+            "FOREST ELDER"
+        ]
     }
 }
